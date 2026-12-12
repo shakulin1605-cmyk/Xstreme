@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'XSTREME_GITHUB_PROJECT.zip'
+      - 'XSTREME_REDESIGNED_SOURCE.zip'
       - '.github/workflows/**'
 
 jobs:
